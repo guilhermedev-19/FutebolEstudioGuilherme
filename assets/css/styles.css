@@ -1,0 +1,489 @@
+/* ===========================
+   ESTILOS GERAIS
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500&display=swap');
+
+:root {
+  --verde-escuro: #1a3a1f;
+  --verde-medio: #2d6a35;
+  --verde-claro: #4caf50;
+  --amarelo: #f5c518;
+  --cinza-fundo: #f4f4f4;
+  --cinza-texto: #444;
+  --branco: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--cinza-fundo);
+  color: var(--cinza-texto);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Oswald', sans-serif;
+}
+
+/* ===========================
+   CABEÇALHO / NAVBAR
+=========================== */
+
+.navbar-topo {
+  background-color: var(--verde-escuro);
+  padding: 12px 0;
+  border-bottom: 3px solid var(--amarelo);
+}
+
+.navbar-topo .logo-texto {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--branco);
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.navbar-topo .logo-texto span {
+  color: var(--amarelo);
+}
+
+.navbar-topo .nav-link {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar-topo .nav-link:hover {
+  color: var(--amarelo) !important;
+}
+
+.navbar-toggler {
+  border-color: rgba(255,255,255,0.4);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* ===========================
+   BOTÃO PERSONALIZADO
+=========================== */
+
+.btn-verde {
+  background-color: var(--verde-claro);
+  color: var(--branco);
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border: none;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.btn-verde:hover {
+  background-color: var(--verde-medio);
+  color: var(--branco);
+}
+
+/* ===========================
+   CARROSSEL
+=========================== */
+
+#carrossel-estadios {
+  border-bottom: 4px solid var(--amarelo);
+}
+
+.img-carrossel {
+  height: 420px;
+  object-fit: cover;
+  filter: brightness(0.65);
+}
+
+.caption-carrossel {
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.caption-carrossel h5 {
+  font-size: 1.8rem;
+  color: var(--amarelo);
+  font-family: 'Oswald', sans-serif;
+}
+
+.caption-carrossel p {
+  font-size: 0.95rem;
+  color: #eee;
+}
+
+/* ===========================
+   SEÇÕES
+=========================== */
+
+.secao-titulo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.6rem;
+  color: var(--verde-escuro);
+  border-left: 5px solid var(--amarelo);
+  padding-left: 12px;
+  margin-bottom: 24px;
+}
+
+.secao-home {
+  padding: 40px 0;
+}
+
+.secao-home:nth-child(even) {
+  background-color: #e9f0ea;
+}
+
+/* ===========================
+   CARDS DE ESTÁDIOS
+=========================== */
+
+.card-estadio {
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-estadio:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.img-card {
+  height: 180px;
+  object-fit: cover;
+}
+
+.texto-cidade {
+  font-size: 0.85rem;
+  color: var(--verde-medio);
+  font-weight: 500;
+}
+
+.card-estadio .card-footer {
+  background-color: transparent;
+  border-top: 1px solid #ddd;
+  padding: 10px;
+}
+
+/* ===========================
+   SEÇÃO DO ALUNO
+=========================== */
+
+.secao-aluno {
+  background-color: var(--verde-escuro);
+  color: var(--branco);
+  padding: 40px 0;
+}
+
+.secao-aluno .secao-titulo {
+  color: var(--amarelo);
+  border-left-color: var(--branco);
+}
+
+.secao-aluno p,
+.secao-aluno li {
+  color: rgba(255,255,255,0.85);
+}
+
+.info-aluno {
+  list-style: none;
+  padding: 0;
+}
+
+.info-aluno li {
+  margin-bottom: 6px;
+}
+
+.tag-rede {
+  display: inline-block;
+  background-color: var(--verde-claro);
+  color: var(--branco);
+  border-radius: 4px;
+  padding: 2px 10px;
+  font-size: 0.85rem;
+  margin-right: 6px;
+  text-decoration: none;
+}
+
+.tag-rede:hover {
+  background-color: var(--amarelo);
+  color: var(--verde-escuro);
+}
+
+/* ===========================
+   PÁGINA DE DETALHE
+=========================== */
+
+.topo-detalhe {
+  background-color: var(--verde-escuro);
+  color: var(--branco);
+  padding: 20px 0;
+  border-bottom: 3px solid var(--amarelo);
+}
+
+.topo-detalhe a {
+  color: var(--amarelo);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.topo-detalhe a:hover {
+  text-decoration: underline;
+}
+
+.img-detalhe {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.nome-estadio {
+  font-size: 2rem;
+  color: var(--verde-escuro);
+  margin-bottom: 12px;
+}
+
+.descricao-longa {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.lista-info {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-info li {
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+
+.label-info {
+  font-weight: 600;
+  color: var(--verde-escuro);
+  margin-right: 6px;
+}
+
+/* Cards de eventos */
+.card-evento {
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.img-evento {
+  height: 160px;
+  object-fit: cover;
+}
+
+/* ===========================
+   RODAPÉ
+=========================== */
+
+footer {
+  background-color: #111;
+  color: rgba(255,255,255,0.6);
+  text-align: center;
+  padding: 16px 0;
+  font-size: 0.85rem;
+}
+
+/* ===========================
+   RESPONSIVIDADE
+=========================== */
+
+@media (max-width: 768px) {
+  .img-carrossel {
+    height: 240px;
+  }
+
+  .caption-carrossel h5 {
+    font-size: 1.2rem;
+  }
+
+  .caption-carrossel p {
+    display: none;
+  }
+
+  .nome-estadio {
+    font-size: 1.5rem;
+    margin-top: 16px;
+  }
+
+  .secao-titulo {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .img-carrossel {
+    height: 180px;
+  }
+
+  .navbar-topo .logo-texto {
+    font-size: 1.2rem;
+  }
+}
+
+/* ===========================
+   AUTENTICAÇÃO (LOGIN/CADASTRO)
+=========================== */
+
+.secao-auth {
+  padding: 60px 0;
+  min-height: 70vh;
+}
+
+.card-auth {
+  background-color: var(--branco);
+  border-radius: 8px;
+  padding: 32px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.texto-auth-rodape {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.9rem;
+}
+
+/* ===========================
+   BOTÃO DE FAVORITO
+=========================== */
+
+.card-estadio {
+  position: relative;
+}
+
+.botao-favorito {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  background-color: rgba(255,255,255,0.85);
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 1.1rem;
+  color: var(--verde-escuro);
+}
+
+.botao-favorito.favorito-marcado {
+  color: #d9364f;
+}
+
+/* ===========================
+   FAVORITO NA TELA DE DETALHES
+=========================== */
+
+.cabecalho-detalhe {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.cabecalho-detalhe .secao-titulo {
+  margin-bottom: 0;
+}
+
+.botao-favorito-detalhe {
+  background-color: var(--branco);
+  border: 1px solid var(--verde-medio);
+  color: var(--verde-escuro);
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.botao-favorito-detalhe:hover {
+  background-color: #e9f0ea;
+}
+
+.botao-favorito-detalhe.favorito-marcado {
+  border-color: #d9364f;
+  color: #d9364f;
+}
+
+/* ===========================
+   CARTÃO DO AUTOR
+=========================== */
+
+.cartao-autor {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.avatar-autor {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid var(--amarelo);
+  flex-shrink: 0;
+}
+
+.minibio-autor {
+  color: rgba(255,255,255,0.85);
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+/* ===========================
+   SEÇÃO DE VISUALIZAÇÃO (GRÁFICO)
+=========================== */
+
+.texto-visualizacao {
+  color: var(--cinza-texto);
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.caixa-grafico {
+  background-color: var(--branco);
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  height: 400px;
+}
+
+/* ===========================
+   CRUD ADMINISTRATIVO
+=========================== */
+
+.tabela-admin {
+  background-color: var(--branco);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 24px;
+}
+
+.formulario-admin {
+  background-color: var(--branco);
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}

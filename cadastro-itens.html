@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Itens | Futebol Studio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-md navbar-topo">
+    <div class="container">
+      <a href="index.html" class="logo-texto">Futebol <span>Studio</span></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu-nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#todos-estadios">Estádios</a></li>
+          <li class="nav-item d-none" id="item-favoritos"><a class="nav-link" href="favoritos.html">Favoritos</a></li>
+          <li class="nav-item d-none" id="item-cadastro-itens"><a class="nav-link" href="cadastro-itens.html">Cadastro de Itens</a></li>
+          <li class="nav-item" id="item-login"><a class="nav-link" href="login.html">Entrar</a></li>
+          <li class="nav-item d-none" id="item-logout"><a class="nav-link" href="#" onclick="encerrarSessao()">Sair (<span id="nome-usuario-menu"></span>)</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="secao-home">
+    <div class="container">
+      <h2 class="secao-titulo">Cadastro de Itens (Administrador)</h2>
+      <div id="aviso-acesso"></div>
+
+      <div id="conteudo-admin" class="d-none">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <p class="mb-0">Gerencie os estádios cadastrados no sistema.</p>
+          <button class="btn btn-verde" id="botao-novo-estadio">+ Novo Estádio</button>
+        </div>
+
+        <div class="tabela-admin">
+          <table class="table table-hover align-middle">
+            <thead>
+              <tr>
+                <th>Nome</th>
+                <th>Cidade/UF</th>
+                <th>Capacidade</th>
+                <th>Destaque</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+            <tbody id="corpo-tabela-admin"></tbody>
+          </table>
+        </div>
+
+        <div class="formulario-admin d-none" id="formulario-admin">
+          <h4 id="titulo-formulario-admin" class="mb-3">Novo Estádio</h4>
+          <div id="erro-formulario-admin" class="alert alert-danger d-none"></div>
+
+          <input type="hidden" id="campo-id-estadio">
+
+          <div class="row">
+            <div class="col-12 col-md-8 mb-3">
+              <label class="form-label">Nome do estádio</label>
+              <input type="text" id="campo-nome-estadio" class="form-control">
+            </div>
+            <div class="col-6 col-md-2 mb-3">
+              <label class="form-label">Cidade</label>
+              <input type="text" id="campo-cidade-estadio" class="form-control">
+            </div>
+            <div class="col-6 col-md-2 mb-3">
+              <label class="form-label">UF</label>
+              <input type="text" id="campo-uf-estadio" class="form-control" maxlength="2">
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-6 col-md-4 mb-3">
+              <label class="form-label">Capacidade</label>
+              <input type="number" id="campo-capacidade-estadio" class="form-control">
+            </div>
+            <div class="col-6 col-md-4 mb-3">
+              <label class="form-label">Ano de construção</label>
+              <input type="number" id="campo-ano-estadio" class="form-control">
+            </div>
+            <div class="col-12 col-md-4 mb-3">
+              <label class="form-label">Time mandante</label>
+              <input type="text" id="campo-time-estadio" class="form-control">
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Caminho da imagem principal</label>
+            <input type="text" id="campo-imagem-estadio" class="form-control" placeholder="assets/img/nome_do_arquivo.jpg">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Descrição curta</label>
+            <textarea id="campo-descricao-estadio" class="form-control" rows="2"></textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Conteúdo detalhado</label>
+            <textarea id="campo-conteudo-estadio" class="form-control" rows="4"></textarea>
+          </div>
+
+          <div class="form-check mb-3">
+            <input type="checkbox" id="campo-destaque-estadio" class="form-check-input">
+            <label class="form-check-label" for="campo-destaque-estadio">Exibir no carrossel de destaques</label>
+          </div>
+
+          <button class="btn btn-verde" id="botao-salvar-estadio">Salvar</button>
+          <button class="btn btn-outline-secondary" id="botao-cancelar-estadio">Cancelar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Futebol Studio — Trabalho Acadêmico</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    carregarUsuarioDaSessao();
+    montarMenuUsuario();
+
+    if (!usuarioLogado || !usuarioLogado.admin) {
+      document.getElementById("aviso-acesso").innerHTML = '<div class="alert alert-danger">Acesso restrito a administradores.</div>';
+    } else {
+      document.getElementById("conteudo-admin").classList.remove("d-none");
+      iniciarAdmin();
+    }
+  </script>
+
+</body>
+</html>

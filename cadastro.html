@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar Conta | Futebol Studio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-md navbar-topo">
+    <div class="container">
+      <a href="index.html" class="logo-texto">Futebol <span>Studio</span></a>
+    </div>
+  </nav>
+
+  <section class="secao-auth">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-sm-8 col-md-5">
+          <div class="card-auth">
+            <h2 class="secao-titulo">Criar Conta</h2>
+
+            <div id="erro-cadastro" class="alert alert-danger d-none"></div>
+            <div id="sucesso-cadastro" class="alert alert-success d-none"></div>
+
+            <div class="mb-3">
+              <label class="form-label">Nome completo</label>
+              <input type="text" id="campo-nome" class="form-control" placeholder="Seu nome completo">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Login</label>
+              <input type="text" id="campo-login" class="form-control" placeholder="Escolha um login">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">E-mail</label>
+              <input type="email" id="campo-email" class="form-control" placeholder="seu@email.com">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Senha</label>
+              <input type="password" id="campo-senha" class="form-control" placeholder="Crie uma senha">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Confirmar senha</label>
+              <input type="password" id="campo-confirmar-senha" class="form-control" placeholder="Repita a senha">
+            </div>
+
+            <button class="btn btn-verde w-100" id="botao-cadastrar">Criar conta</button>
+
+            <p class="texto-auth-rodape">
+              Já tem conta? <a href="login.html">Entrar</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Futebol Studio — Trabalho Acadêmico</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script>
+    document.getElementById("botao-cadastrar").addEventListener("click", function () {
+      const nome = document.getElementById("campo-nome").value;
+      const login = document.getElementById("campo-login").value;
+      const email = document.getElementById("campo-email").value;
+      const senha = document.getElementById("campo-senha").value;
+      const confirmarSenha = document.getElementById("campo-confirmar-senha").value;
+      realizarCadastro(nome, login, email, senha, confirmarSenha);
+    });
+  </script>
+
+</body>
+</html>

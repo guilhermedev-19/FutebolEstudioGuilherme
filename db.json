@@ -1,0 +1,254 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@futebolstudio.com",
+      "admin": true
+    },
+    {
+      "id": 2,
+      "login": "torcedor",
+      "senha": "123",
+      "nome": "Torcedor Comum",
+      "email": "torcedor@futebolstudio.com",
+      "admin": false
+    }
+  ],
+  "estadios": [
+    {
+      "id": 1,
+      "nome": "Maracanã",
+      "cidade": "Rio de Janeiro",
+      "estado": "RJ",
+      "capacidade": 78838,
+      "ano_construcao": 1950,
+      "descricao": "O Maracanã é o estádio mais famoso do Brasil e um dos maiores do mundo. Foi palco da Copa do Mundo de 1950 e de 2014, além de duas finais olímpicas.",
+      "conteudo": "Inaugurado em 1950 para a Copa do Mundo, o Maracanã já recebeu mais de 200 mil torcedores em uma única partida. Passou por reformas em 2013 e é administrado pelo consórcio Flamengo/Fluminense. É considerado um patrimônio cultural do futebol mundial.",
+      "time_mandante": "Flamengo e Fluminense",
+      "destaque": true,
+      "imagem_principal": "assets/img/maracana.jpg",
+      "eventos": [
+        {
+          "id": 1,
+          "nome": "Final da Copa do Mundo 1950",
+          "descricao": "Palco da fatídica partida entre Brasil e Uruguai, conhecida como o Maracanazo.",
+          "imagem": "assets/img/eventos/maracana_copa1950.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Final da Copa do Mundo 2014",
+          "descricao": "Recebeu a grande final entre Alemanha e Argentina, com vitória alemã por 1 a 0.",
+          "imagem": "assets/img/eventos/maracana_copa2014.jpg"
+        },
+        {
+          "id": 3,
+          "nome": "Cerimônia de Abertura das Olimpíadas 2016",
+          "descricao": "Sediou a grandiosa cerimônia de abertura dos Jogos Olímpicos do Rio de Janeiro.",
+          "imagem": "assets/img/eventos/maracana_olimpiadas.jpg"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Arena Corinthians",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "capacidade": 49205,
+      "ano_construcao": 2014,
+      "descricao": "Conhecida como Itaquerão, a Arena Corinthians foi construída especialmente para a Copa do Mundo de 2014 e é a casa do Sport Club Corinthians Paulista.",
+      "conteudo": "Inaugurada às pressas para a Copa do Mundo de 2014, a arena sediou o jogo de abertura do torneio. Localizada no bairro de Itaquera, zona leste de São Paulo, é considerada uma das arenas mais modernas do Brasil. O estádio tem capacidade para mais de 49 mil pessoas.",
+      "time_mandante": "Corinthians",
+      "destaque": true,
+      "imagem_principal": "assets/img/arena_corinthians.jpg",
+      "eventos": [
+        {
+          "id": 1,
+          "nome": "Abertura da Copa do Mundo 2014",
+          "descricao": "Recebeu o jogo inaugural da Copa entre Brasil e Croácia, com vitória brasileira de 3 a 1.",
+          "imagem": "assets/img/eventos/corinthians_abertura2014.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Final do Campeonato Paulista 2023",
+          "descricao": "Palco da grande final entre Corinthians e Água Santa, com título do Corinthians.",
+          "imagem": "assets/img/eventos/corinthians_paulista2023.jpg"
+        },
+        {
+          "id": 3,
+          "nome": "Show de Paul McCartney 2023",
+          "descricao": "O ex-Beatle se apresentou para mais de 45 mil pessoas na arena paulistana.",
+          "imagem": "assets/img/eventos/corinthians_paul.jpg"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Allianz Parque",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "capacidade": 43713,
+      "ano_construcao": 2014,
+      "descricao": "Casa do Palmeiras, o Allianz Parque é considerado um dos estádios mais modernos e bonitos do Brasil, com excelente infraestrutura e visibilidade.",
+      "conteudo": "Inaugurado em novembro de 2014, o Allianz Parque substituiu o antigo Palestra Itália. É referência em conforto e tecnologia entre os estádios brasileiros, com naming rights vendidos para a seguradora Allianz. Além de jogos, o espaço recebe grandes shows nacionais e internacionais.",
+      "time_mandante": "Palmeiras",
+      "destaque": true,
+      "imagem_principal": "assets/img/allianz.jpg",
+      "eventos": [
+        {
+          "id": 1,
+          "nome": "Inauguração com Palmeiras x Atlético-MG (2014)",
+          "descricao": "O estádio foi inaugurado com empate de 0 a 0 entre Palmeiras e Atlético-MG em novembro de 2014.",
+          "imagem": "assets/img/eventos/allianz_inauguracao.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Show de Coldplay (2016)",
+          "descricao": "A banda britânica lotou o Allianz Parque em sua turnê A Head Full of Dreams.",
+          "imagem": "assets/img/eventos/allianz_coldplay.jpg"
+        },
+        {
+          "id": 3,
+          "nome": "Final da Libertadores Brasileira 2021",
+          "descricao": "Recebeu jogos decisivos do Palmeiras em sua campanha pelo título continental.",
+          "imagem": "assets/img/eventos/allianz_libertadores.jpg"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Arena MRV",
+      "cidade": "Belo Horizonte",
+      "estado": "MG",
+      "capacidade": 46000,
+      "ano_construcao": 2023,
+      "descricao": "A mais nova arena do futebol brasileiro, inaugurada em 2023 e casa do Atlético Mineiro. É o primeiro grande estádio privado de Minas Gerais.",
+      "conteudo": "A Arena MRV foi inaugurada em agosto de 2023 e representa um novo padrão de estádio no Brasil: 100% privado, moderno e focado na experiência do torcedor. Com tecnologia de ponta, o estádio tem telões gigantes, acústica projetada e áreas de convivência diferenciadas.",
+      "time_mandante": "Atlético Mineiro",
+      "destaque": false,
+      "imagem_principal": "assets/img/arena_mrv.jpg",
+      "eventos": [
+        {
+          "id": 1,
+          "nome": "Inauguração oficial (2023)",
+          "descricao": "A arena foi inaugurada com grande festa em agosto de 2023, com show e partida do Galo.",
+          "imagem": "assets/img/eventos/mrv_inauguracao.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Primeiro clássico Atlético x Cruzeiro",
+          "descricao": "O estádio recebeu seu primeiro clássico mineiro, com vitória dos cruzeirenses.",
+          "imagem": "assets/img/eventos/mrv_classico.jpg"
+        },
+        {
+          "id": 3,
+          "nome": "Brasileirão 2024",
+          "descricao": "Palco de grandes jogos do Atlético Mineiro na temporada 2024 do Campeonato Brasileiro.",
+          "imagem": "assets/img/eventos/mrv_brasileirao.jpg"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Arena da Baixada",
+      "cidade": "Curitiba",
+      "estado": "PR",
+      "capacidade": 41456,
+      "ano_construcao": 1914,
+      "descricao": "Estádio do Atlético Paranaense, reformado para a Copa de 2014. Uma das arenas mais compactas e barulhentas do país, com torcida muito próxima ao gramado.",
+      "conteudo": "Fundado em 1914 e reformado para a Copa do Mundo de 2014, o estádio do CAP é famoso pela atmosfera intensa que a proximidade da torcida com o campo proporciona. A distância entre a arquibancada e o gramado é uma das menores entre os grandes estádios brasileiros.",
+      "time_mandante": "Athletico Paranaense",
+      "destaque": false,
+      "imagem_principal": "assets/img/baixada.jpg",
+      "eventos": [
+        {
+          "id": 1,
+          "nome": "Jogos da Copa do Mundo 2014",
+          "descricao": "Recebeu quatro partidas da fase de grupos da Copa do Mundo de 2014.",
+          "imagem": "assets/img/eventos/baixada_copa2014.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Final da Copa Sul-Americana 2018",
+          "descricao": "Palco do jogo que deu ao Athletico Paranaense seu primeiro título continental.",
+          "imagem": "assets/img/eventos/baixada_sulamericana.jpg"
+        },
+        {
+          "id": 3,
+          "nome": "Clássico Atletiba",
+          "descricao": "Tradicional rivalidade paranaense que lota o estádio a cada edição.",
+          "imagem": "assets/img/eventos/baixada_atletiba.jpg"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "Mineirão",
+      "cidade": "Belo Horizonte",
+      "estado": "MG",
+      "capacidade": 61846,
+      "ano_construcao": 1965,
+      "descricao": "O Mineirão é o maior estádio de Minas Gerais e um dos mais tradicionais do Brasil. Reformado para a Copa de 2014, é palco de clássicos históricos do futebol mineiro.",
+      "conteudo": "Inaugurado em 1965, o Estádio Governador Magalhães Pinto, conhecido como Mineirão, passou por uma grande reforma entre 2010 e 2013 para receber jogos da Copa do Mundo de 2014. O estádio é famoso por sua atmosfera única e por ter sediado o jogo mais traumático da história do futebol brasileiro: o 7 a 1 sofrido para a Alemanha. Atualmente é administrado pela Minas Arena e é a casa de Cruzeiro.",
+      "time_mandante": "Cruzeiro",
+      "destaque": true,
+      "imagem_principal": "assets/img/mineirao.jpg",
+      "eventos": [
+        {
+          "id": 1,
+          "nome": "Brasil 1 x 7 Alemanha (Copa 2014)",
+          "descricao": "O Mineirão foi palco da maior derrota da história da seleção brasileira, na semifinal da Copa do Mundo de 2014.",
+          "imagem": "assets/img/eventos/mineirao_7a1.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Final da Copa das Confe3derações 2013",
+          "descricao": "Recebeu a semifinal entre Brasil e Uruguai na Copa das Confederações de 2013, com vitória do Brasil por 2 a 1.",
+          "imagem": "assets/img/eventos/mineirao_confederacoes.jpg"
+        },
+        {
+          "id": 3,
+          "nome": "Clássico Mineiro",
+          "descricao": "O Mineirão é o palco tradicional do clássico entre Atlético Mineiro e Cruzeiro, um dos mais acirrados do futebol brasileiro.",
+          "imagem": "assets/img/eventos/mineirao_classico.jpg"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Beira-Rio",
+      "cidade": "Porto Alegre",
+      "estado": "RS",
+      "capacidade": 50128,
+      "ano_construcao": 1969,
+      "descricao": "Estádio do Internacional, às margens do Rio Guaíba. Reformado para a Copa de 2014, é um dos estádios mais bonitos do Brasil pela sua localização privilegiada.",
+      "conteudo": "Inaugurado em 1969 e reformado para a Copa do Mundo de 2014, o Beira-Rio é um dos cartões-postais de Porto Alegre. Sua localização à beira do Lago Guaíba oferece uma das vistas mais bonitas do futebol brasileiro. Tem capacidade para mais de 50 mil torcedores.",
+      "time_mandante": "Internacional",
+      "destaque": true,
+      "imagem_principal": "assets/img/beira_rio.jpg",
+      "eventos": [
+        {
+          "id": 1,
+          "nome": "Jogos da Copa do Mundo 2014",
+          "descricao": "Sediou quatro partidas do Mundial, incluindo jogos de times como Inglaterra e Itália.",
+          "imagem": "assets/img/eventos/beirao_copa2014.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Título Brasileiro do Inter 2009",
+          "descricao": "Palco da conquista do Campeonato Brasileiro de 2009 pelo Internacional.",
+          "imagem": "assets/img/eventos/beira_brasileiro.jpg"
+        },
+        {
+          "id": 3,
+          "nome": "Final Gaúcha do Grenal",
+          "descricao": "O clássico Grenal no Beira-Rio é um dos espetáculos mais esperados do futebol gaúcho.",
+          "imagem": "assets/img/eventos/beira_grenal.jpg"
+        }
+      ]
+    }
+  ],
+  "favoritos": []
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futebol Studio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-md navbar-topo">
+    <div class="container">
+      <a href="index.html" class="logo-texto">Futebol <span>Studio</span></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu-nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#todos-estadios">Estádios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#visualizacao">Visualização</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item d-none" id="item-favoritos"><a class="nav-link" href="favoritos.html">Favoritos</a></li>
+          <li class="nav-item d-none" id="item-cadastro-itens"><a class="nav-link" href="cadastro-itens.html">Cadastro de Itens</a></li>
+          <li class="nav-item" id="item-login"><a class="nav-link" href="login.html">Entrar</a></li>
+          <li class="nav-item d-none" id="item-logout"><a class="nav-link" href="#" onclick="encerrarSessao()">Sair (<span id="nome-usuario-menu"></span>)</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="secao-home" id="destaques">
+    <div class="container">
+      <h2 class="secao-titulo">Estádios em Destaque</h2>
+    </div>
+
+    <div id="carrossel-estadios" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators" id="carrossel-indicadores"></div>
+
+      <div class="carousel-inner" id="carrossel-inner"></div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carrossel-estadios" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carrossel-estadios" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Próximo</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="secao-home" id="todos-estadios">
+    <div class="container">
+      <h2 class="secao-titulo">Todos os Estádios</h2>
+      <div class="mb-4">
+        <input type="text" id="campo-pesquisa" class="form-control" placeholder="Pesquisar por nome ou descrição...">
+      </div>
+      <div class="row" id="lista-estadios">
+      </div>
+    </div>
+  </section>
+
+  <section class="secao-home" id="visualizacao">
+    <div class="container">
+      <h2 class="secao-titulo">Capacidade dos Estádios</h2>
+      <p class="texto-visualizacao">Clique em uma barra do gráfico para ver os detalhes do estádio.</p>
+      <div class="caixa-grafico">
+        <canvas id="grafico-capacidade"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao-aluno" id="sobre">
+    <div class="container">
+      <h2 class="secao-titulo">Sobre o Projeto</h2>
+      <div class="row">
+        <div class="col-12 col-md-6 mb-4">
+          <p>
+            Este site foi desenvolvido como trabalho prático da disciplina de Desenvolvimento Web.
+            O projeto apresenta os principais estádios de futebol do Brasil, com informações sobre
+            cada arena e os eventos mais marcantes realizados nelas.
+          </p>
+          <p>
+            Os dados são carregados dinamicamente a partir de uma estrutura JSON utilizando JavaScript,
+            e o layout é responsivo, adaptado para diferentes tamanhos de tela.
+          </p>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="cartao-autor">
+            <img src="https://ui-avatars.com/api/?name=Guilherme+Enzo&background=4caf50&color=fff&size=160&bold=true" alt="Avatar do autor" class="avatar-autor">
+            <div>
+              <h5 style="color: var(--amarelo); font-family: 'Oswald', sans-serif;">Guilherme Enzo</h5>
+              <p class="minibio-autor">
+                Estudante de Engenharia de Software apaixonado por futebol e tecnologia. Gosta de
+                unir os dois interesses em projetos que misturam dados esportivos com boas práticas
+                de desenvolvimento web.
+              </p>
+            </div>
+          </div>
+          <ul class="info-aluno">
+            <li><strong>Aluno(a):</strong> Guilherme Enzo</li>
+            <li><strong>Curso:</strong> Engenharia de Software</li>
+            <li><strong>Turma:</strong> Noite</li>
+            <li><strong>Disciplina:</strong> Desenvolvimento Web</li>
+          </ul>
+          <div class="mt-3">
+            <span style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Redes sociais: </span>
+            <a href="#" class="tag-rede">GitHub</a>
+            <a href="#" class="tag-rede">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Futebol Studio — Trabalho Acadêmico</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    iniciarHome();
+  </script>
+
+</body>
+</html>
